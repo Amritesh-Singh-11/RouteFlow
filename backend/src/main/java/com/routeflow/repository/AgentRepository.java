@@ -1,0 +1,1 @@
+package com.routeflow.repository; import com.routeflow.entity.*; import com.routeflow.enums.*; import org.springframework.data.jpa.repository.*; import java.util.*; public interface AgentRepository extends JpaRepository<Agent,Long> { Optional<Agent> findByUserId(Long id); List<Agent> findByActiveTrueAndAvailabilityStatus(AvailabilityStatus status); }

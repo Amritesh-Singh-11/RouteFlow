@@ -1,0 +1,1 @@
+package com.routeflow.repository; import com.routeflow.entity.*; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface AreaRepository extends JpaRepository<Area,Long> { Optional<Area> findFirstByPincodeAndActiveTrue(String pincode); }

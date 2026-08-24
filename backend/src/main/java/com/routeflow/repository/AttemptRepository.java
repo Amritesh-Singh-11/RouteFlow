@@ -1,0 +1,1 @@
+package com.routeflow.repository; import com.routeflow.entity.*; import org.springframework.data.jpa.repository.*; import java.util.*; public interface AttemptRepository extends JpaRepository<DeliveryAttempt,Long> { List<DeliveryAttempt> findByOrderIdOrderByAttemptNumberAsc(Long id); }

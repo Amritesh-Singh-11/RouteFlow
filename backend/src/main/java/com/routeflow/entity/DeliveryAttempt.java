@@ -1,0 +1,2 @@
+package com.routeflow.entity; import jakarta.persistence.*; import lombok.*; import java.time.*;
+@Entity @Getter @Setter @NoArgsConstructor public class DeliveryAttempt { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @ManyToOne private DeliveryOrder order; @ManyToOne private Agent agent; private int attemptNumber; private LocalDate scheduledDate; private String status,failureReason; private Instant createdAt=Instant.now(),completedAt; }

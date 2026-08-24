@@ -1,0 +1,2 @@
+package com.routeflow.entity; import com.routeflow.enums.OrderType; import jakarta.persistence.*; import lombok.*; import java.math.BigDecimal; import java.time.Instant;
+@Entity @Getter @Setter @NoArgsConstructor public class CodSurcharge { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @Enumerated(EnumType.STRING) private OrderType orderType; private BigDecimal surcharge; private boolean active=true; private Instant createdAt=Instant.now(); private Instant updatedAt=Instant.now(); }

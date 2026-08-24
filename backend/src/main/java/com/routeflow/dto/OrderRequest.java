@@ -1,0 +1,2 @@
+package com.routeflow.dto; import com.routeflow.enums.*; import jakarta.validation.constraints.*;
+public record OrderRequest(@NotNull AddressRequest pickup,@NotNull AddressRequest drop,@NotNull @Positive Double actualWeight,@NotNull @Positive Double length,@NotNull @Positive Double breadth,@NotNull @Positive Double height,@NotNull OrderType orderType,@NotNull PaymentType paymentType) { public record AddressRequest(@NotBlank String addressLine,@NotBlank String city,@NotBlank String state,@NotBlank String pincode,Double latitude,Double longitude) {} }

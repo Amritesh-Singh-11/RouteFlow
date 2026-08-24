@@ -1,0 +1,2 @@
+package com.routeflow.entity; import com.routeflow.enums.OrderStatus; import jakarta.persistence.*; import lombok.*; import java.time.Instant;
+@Entity @Getter @Setter @NoArgsConstructor public class OrderStatusHistory { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @ManyToOne(optional=false) private DeliveryOrder order; @Enumerated(EnumType.STRING) private OrderStatus status; @ManyToOne private User actor; private Instant timestamp=Instant.now(); private String remarks; }

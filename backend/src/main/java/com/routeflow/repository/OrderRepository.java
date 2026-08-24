@@ -1,0 +1,1 @@
+package com.routeflow.repository; import com.routeflow.entity.*; import org.springframework.data.jpa.repository.*; import java.util.*; public interface OrderRepository extends JpaRepository<DeliveryOrder,Long> { List<DeliveryOrder> findByCustomerIdOrderByCreatedAtDesc(Long id); List<DeliveryOrder> findByAssignedAgentIdOrderByCreatedAtDesc(Long id); }

@@ -1,0 +1,2 @@
+package com.routeflow.entity; import com.routeflow.enums.AvailabilityStatus; import jakarta.persistence.*; import lombok.*;
+@Entity @Getter @Setter @NoArgsConstructor public class Agent { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; @OneToOne(optional=false) private User user; private Double currentLatitude; private Double currentLongitude; @ManyToOne private Zone currentZone; @Enumerated(EnumType.STRING) private AvailabilityStatus availabilityStatus=AvailabilityStatus.OFFLINE; private boolean active=true; }

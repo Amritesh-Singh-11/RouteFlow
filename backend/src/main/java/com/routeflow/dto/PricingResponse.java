@@ -1,0 +1,1 @@
+package com.routeflow.dto; import com.routeflow.enums.ZoneType; import java.math.BigDecimal; public record PricingResponse(String pickupZone,String dropZone,ZoneType zoneType,double volumetricWeight,double actualWeight,double billableWeight,BigDecimal deliveryCharge,BigDecimal codSurcharge,BigDecimal totalCharge) {}

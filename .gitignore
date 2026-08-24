@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+target/
+**/target/
+
+# Environment secrets and local tooling
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+backend/.mvn/
+backend/package.json
+backend/package-lock.json
+frontend/frontend/
+
+# Logs and OS files
+*.log
+hs_err_pid*.log
+.DS_Store
